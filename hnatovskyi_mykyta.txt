@@ -1,3 +1,3 @@
 Meno: Mykyta Hnatovskyi
 Zadanie: Zadanie 2 - Python
-GitHub repozitar: <DOPLNIT_URL_GITHUB_REPOZITARA>
+GitHub repozitar: https://github.com/MykytaHn823/zadanie-2-python

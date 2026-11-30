@@ -5,3 +5,4 @@ build/
 *.pyo
 *.spec
 .pytest_cache/
+desktop.ini

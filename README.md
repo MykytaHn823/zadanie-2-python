@@ -2,6 +2,9 @@
 
 Desktopová aplikácia v jazyku Python (`Tkinter` + `Matplotlib`), ktorá implementuje oba inžinierske vzorce z aplikácie Mendix a spĺňa všetky požiadavky zadania **Zadanie 2 – Python**.
 
+- **GitHub repozitár**: https://github.com/MykytaHn823/zadanie-2-python
+- **Priame stiahnutie `.exe` (bez Pythonu)**: https://github.com/MykytaHn823/zadanie-2-python/raw/main/dist/Zadanie2_Python.exe
+
 ## Implementované vzorce z Mendixu
 
 1. **Rezná rýchlosť ($v_c$)**
@@ -24,7 +27,7 @@ Desktopová aplikácia v jazyku Python (`Tkinter` + `Matplotlib`), ktorá implem
 3. **Výpočet** – Nad celým poľom vstupných hodnôt sa vypočíta vybraný vzorec z Mendixu (`vc` alebo `σ`), pričom je možné zmeniť parameter (`D` alebo `S`) a pole prepočítať.
 4. **Graf a GUI** – V jednom porovnávacom grafe (`Graf porovnania`) sa súčasne zobrazujú pôvodné aj vypočítané hodnoty (s možnosťou prepínania medzi dvoma osami Y a spoločnou osou Y). Grafické rozhranie v `Tkinter` obsahuje tlačidlá, vstupné polia, popisy, tabuľku hodnôt aj samostatnú sekciu na výpočet vzorca pre ľubovoľné zadané číslo.
 5. **Kompilácia** – Aplikácia sa kompiluje pomocou `PyInstaller` do samostatného spustiteľného súboru `dist/Zadanie2_Python.exe`, ktorý funguje aj na počítači bez nainštalovaného Pythonu.
-6. **Odovzdanie a obhajoba** – Projekt je pripravený na nahratie na GitHub a odkaz na repozitár je pripravený v súbore `hnatovskyi_mykyta.txt`.
+6. **Odovzdanie a obhajoba** – Projekt je nahraný na GitHub (https://github.com/MykytaHn823/zadanie-2-python) a odkaz na repozitár je uložený v súbore `hnatovskyi_mykyta.txt`.
 
 ## Štruktúra projektu
 
