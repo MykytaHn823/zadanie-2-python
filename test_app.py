@@ -154,6 +154,36 @@ class TestEngineeringGUI(unittest.TestCase):
         self.app.calculate_single()
         self.assertIn("500.02 MPa", self.app.single_result_var.get())
 
+    def test_chart_non_overlapping_and_2d_scroll_viewport(self) -> None:
+        # Graf vykresľuje pôvodné stĺpce (patches) aj vypočítanú čiaru (lines)
+        ax1 = self.app.figure.axes[0]
+        ax2 = self.app.figure.axes[1]
+        self.assertEqual(len(ax1.patches), len(self.app.input_values))
+        self.assertEqual(len(ax2.lines), 1)
+
+        # Prepínanie medzi grafom a tabuľkou v pravom bloku
+        self.app.switch_view("table")
+        self.assertEqual(self.app.active_view, "table")
+        self.app.switch_view("chart")
+        self.assertEqual(self.app.active_view, "chart")
+
+        # Pri zmenšenom okne musí byť možné vodorovne aj zvisle listovať pravý blok
+        self.root.geometry("600x450")
+        self.root.update()
+        scrollregion = [
+            float(val)
+            for val in self.app.viewport_canvas.cget("scrollregion").split()
+        ]
+        self.assertEqual(len(scrollregion), 4)
+        self.assertGreater(scrollregion[2], 600.0)
+        self.assertGreater(scrollregion[3], 450.0)
+
+        self.app.viewport_canvas.xview_moveto(0.5)
+        self.app.viewport_canvas.yview_moveto(0.5)
+        self.root.update()
+        self.assertGreater(self.app.viewport_canvas.xview()[0], 0.0)
+        self.assertGreater(self.app.viewport_canvas.yview()[0], 0.0)
+
 
 if __name__ == "__main__":
     unittest.main()
